@@ -1,0 +1,12 @@
+{
+  "ConnectionStrings": {
+    "DefaultConnection": "Server=tcp:<server>.database.windows.net,1433;Initial Catalog=<database>;User ID=<user>;Password=<password>;Encrypt=True;TrustServerCertificate=False;"
+  },
+  "ExternalApi": {
+    "BaseUrl": "https://api.ejemplo.com",
+    "ApiKey": "tu-api-key-aqui"
+  },
+  "Cors": {
+    "AllowedOrigins": []
+  }
+}

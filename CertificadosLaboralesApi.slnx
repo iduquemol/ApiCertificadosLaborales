@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CertificadosLaboralesApi.Tests/CertificadosLaboralesApi.Tests.csproj" />
+  <Project Path="CertificadosLaboralesApi/CertificadosLaboralesApi.csproj" />
+</Solution>
