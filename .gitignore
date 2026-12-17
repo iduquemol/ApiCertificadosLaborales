@@ -1,5 +1,11 @@
+## Archivos de configuración con credenciales locales
+appsettings.Development.json
+appsettings.json
+
+## Carpetas de compilación y temporales de .NET / Visual Studio
 bin/
 obj/
 .vs/
-CertificadosLaboralesApi/appsettings.json
-CertificadosLaboralesApi/appsettings.*.Development.json
+.vscode/
+*.user
+*.suo
